@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 194" width="880" height="194" role="img" aria-label="Telecom Value at Risk — Retention Engine">
+  <defs>
+    <linearGradient id="p1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#150F0B" />
+      <stop offset="100%" stop-color="#221711" />
+    </linearGradient>
+    <linearGradient id="p1BtnSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3E9DC" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C2613F" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#F3E9DC" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="p1BtnClip">
+      <rect x="618" y="141" width="238" height="30" rx="5" />
+    </clipPath>
+    <style>
+      .curve-trace { stroke-dasharray: 24 80; stroke-dashoffset: 104; animation: trace 2.8s linear infinite; }
+      .dot-live { animation: beat 2.2s ease-in-out infinite; }
+      .btn-sheen { animation: glide 4.8s ease-in-out infinite; }
+      .arrow-nudge { animation: nudge 2.6s ease-in-out infinite; }
+      @keyframes trace { from { stroke-dashoffset: 104; } to { stroke-dashoffset: 0; } }
+      @keyframes beat { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes glide { 0% { transform: translateX(-90px); } 45%, 100% { transform: translateX(280px); } }
+      @keyframes nudge { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -2px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect width="880" height="194" rx="7" fill="url(#p1Bg)" />
+  <rect x="0.75" y="0.75" width="878.5" height="192.5" rx="7" fill="none" stroke="#4A3223" stroke-width="1.3" />
+  <rect x="0.75" y="0.75" width="6.5" height="192.5" rx="3" fill="#C2613F" />
+
+  <circle cx="38" cy="33" r="3" fill="#C2613F" class="dot-live" />
+  <text x="50" y="37" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#C2613F" font-weight="700">GCI WORLD 2026 · CHURN &amp; VALUE-AT-RISK</text>
+
+  <text x="36" y="76" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="22" fill="#F3E9DC">Telecom Value at Risk — Retention Engine</text>
+  <text x="36" y="103" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="12.6" fill="#F3E9DC" fill-opacity="0.78">Ranks 100K telecom subscribers by churn risk × ARPU so retention budgets</text>
+  <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="12.6" fill="#F3E9DC" fill-opacity="0.78">target high-value accounts first instead of spraying blanket discounts.</text>
+
+  <text x="36" y="160" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10" fill="#A48F7A">Python  ·  XGBoost  ·  LightGBM  ·  106 Features</text>
+
+  <line x1="590" y1="24" x2="590" y2="171" stroke="#4A3223" stroke-width="1.2" />
+
+  <path d="M 782 46 C 798 44, 806 32, 822 30 C 834 29, 842 22, 854 18" fill="none" stroke="#4A3223" stroke-width="2" stroke-linecap="round" />
+  <path d="M 782 46 C 798 44, 806 32, 822 30 C 834 29, 842 22, 854 18" fill="none" stroke="#C2613F" stroke-width="2.2" stroke-linecap="round" class="curve-trace" />
+  <circle cx="854" cy="18" r="2.8" fill="#F3E9DC" class="dot-live" />
+
+  <text x="618" y="76" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="33" fill="#C2613F">$1.29M</text>
+  <text x="618" y="98" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.6" fill="#F3E9DC" font-weight="600">PROJECTED RETAINED REVENUE</text>
+  <text x="618" y="120" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="12.5" fill="#A48F7A">0.6976 ROC-AUC · +59.9% ROI</text>
+
+  <g clip-path="url(#p1BtnClip)">
+    <rect x="618" y="141" width="238" height="30" rx="5" fill="#261913" />
+    <rect x="618" y="141" width="76" height="30" fill="url(#p1BtnSheen)" class="btn-sheen" />
+    <rect x="618" y="141" width="4.5" height="30" fill="#C2613F" />
+    <circle cx="633" cy="152" r="1.7" fill="none" stroke="#F3E9DC" stroke-width="1.2" />
+    <circle cx="633" cy="160" r="1.7" fill="none" stroke="#F3E9DC" stroke-width="1.2" />
+    <circle cx="640" cy="156" r="1.8" fill="#C2613F" />
+    <line x1="633" y1="153.7" x2="633" y2="158.3" stroke="#F3E9DC" stroke-width="1.15" />
+    <path d="M 633 158.3 C 633 156, 638.2 156, 638.2 156" fill="none" stroke="#A48F7A" stroke-width="1.15" />
+    <text x="650" y="159.5" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10" font-weight="600" fill="#F3E9DC">Telecom-VaR</text>
+    <text x="844" y="160" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13" font-weight="700" fill="#C2613F" class="arrow-nudge">↗</text>
+  </g>
+  <rect x="618" y="141" width="238" height="30" rx="5" fill="none" stroke="#C2613F" stroke-width="1.15" />
+</svg>

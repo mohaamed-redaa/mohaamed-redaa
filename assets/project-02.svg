@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 194" width="880" height="194" role="img" aria-label="Retail Intelligence Dashboard">
+  <defs>
+    <linearGradient id="p2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#150F0B" />
+      <stop offset="100%" stop-color="#1F1B13" />
+    </linearGradient>
+    <linearGradient id="p2BtnSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3E9DC" stop-opacity="0" />
+      <stop offset="50%" stop-color="#6B6F4E" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#F3E9DC" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="p2BtnClip">
+      <rect x="618" y="141" width="238" height="30" rx="5" />
+    </clipPath>
+    <style>
+      .cluster-ring { transform-origin: 836px 31px; animation: spinRing 12s linear infinite; }
+      .dot-live { animation: beat 2.3s ease-in-out infinite; }
+      .dot-live-2 { animation: beat 2.3s ease-in-out 0.8s infinite; }
+      .btn-sheen { animation: glide 4.8s ease-in-out 0.6s infinite; }
+      .arrow-nudge { animation: nudge 2.6s ease-in-out 0.4s infinite; }
+      @keyframes spinRing { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes beat { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes glide { 0% { transform: translateX(-90px); } 45%, 100% { transform: translateX(280px); } }
+      @keyframes nudge { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -2px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect width="880" height="194" rx="7" fill="url(#p2Bg)" />
+  <rect x="0.75" y="0.75" width="878.5" height="192.5" rx="7" fill="none" stroke="#4A3223" stroke-width="1.3" />
+  <rect x="0.75" y="0.75" width="6.5" height="192.5" rx="3" fill="#6B6F4E" />
+
+  <circle cx="38" cy="33" r="3" fill="#6B6F4E" class="dot-live" />
+  <text x="50" y="37" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#6B6F4E" font-weight="700">CUSTOMER SEGMENTATION · RFM &amp; K-MEANS</text>
+
+  <text x="36" y="76" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="22" fill="#F3E9DC">Retail Intelligence Dashboard</text>
+  <text x="36" y="103" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="12.6" fill="#F3E9DC" fill-opacity="0.78">Processes 540K+ e-commerce transactions into RFM, tenure, and AOV features</text>
+  <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="12.6" fill="#F3E9DC" fill-opacity="0.78">to cluster 4,300+ customers inside an interactive Streamlit &amp; Plotly app.</text>
+
+  <text x="36" y="160" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10" fill="#A48F7A">Pandas  ·  Scikit-learn  ·  Streamlit  ·  Plotly</text>
+
+  <line x1="590" y1="24" x2="590" y2="171" stroke="#4A3223" stroke-width="1.2" />
+
+  <circle cx="836" cy="31" r="13" fill="none" stroke="#6B6F4E" stroke-width="1" stroke-dasharray="3 3" class="cluster-ring" />
+  <circle cx="834" cy="29" r="3" fill="#C2613F" class="dot-live" />
+  <circle cx="841" cy="33" r="2.4" fill="#F3E9DC" class="dot-live-2" />
+  <circle cx="831" cy="36" r="2.1" fill="#6B6F4E" />
+  <circle cx="806" cy="40" r="2.4" fill="#A48F7A" class="dot-live-2" />
+  <circle cx="812" cy="46" r="2" fill="#6B6F4E" />
+  <circle cx="801" cy="46" r="1.8" fill="#4A3223" stroke="#A48F7A" stroke-width="0.9" />
+
+  <text x="618" y="76" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="33" fill="#F3E9DC">73%</text>
+  <text x="618" y="98" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="9.5" letter-spacing="1.6" fill="#6B6F4E" font-weight="700">VIP SHARE OF REVENUE (£8.6M)</text>
+  <text x="618" y="120" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="12.5" fill="#A48F7A">540K+ orders · 4,300+ customers</text>
+
+  <g clip-path="url(#p2BtnClip)">
+    <rect x="618" y="141" width="238" height="30" rx="5" fill="#202218" />
+    <rect x="618" y="141" width="76" height="30" fill="url(#p2BtnSheen)" class="btn-sheen" />
+    <rect x="618" y="141" width="4.5" height="30" fill="#6B6F4E" />
+    <circle cx="633" cy="152" r="1.7" fill="none" stroke="#F3E9DC" stroke-width="1.2" />
+    <circle cx="633" cy="160" r="1.7" fill="none" stroke="#F3E9DC" stroke-width="1.2" />
+    <circle cx="640" cy="156" r="1.8" fill="#6B6F4E" />
+    <line x1="633" y1="153.7" x2="633" y2="158.3" stroke="#F3E9DC" stroke-width="1.15" />
+    <path d="M 633 158.3 C 633 156, 638.2 156, 638.2 156" fill="none" stroke="#A48F7A" stroke-width="1.15" />
+    <text x="650" y="159.5" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10" font-weight="600" fill="#F3E9DC">Retail-Intelligence</text>
+    <text x="844" y="160" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13" font-weight="700" fill="#6B6F4E" class="arrow-nudge">↗</text>
+  </g>
+  <rect x="618" y="141" width="238" height="30" rx="5" fill="none" stroke="#6B6F4E" stroke-width="1.15" />
+</svg>
