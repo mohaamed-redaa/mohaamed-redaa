@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 252" width="880" height="252" role="img" aria-label="About Mohamed Reda">
+  <defs>
+    <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#150F0B" />
+      <stop offset="100%" stop-color="#211711" />
+    </linearGradient>
+    <linearGradient id="abSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3E9DC" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C2613F" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#F3E9DC" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="abLineClip">
+      <rect x="24" y="51" width="832" height="2" />
+    </clipPath>
+    <style>
+      .line-sweep { animation: sweepX 5.5s ease-in-out infinite; }
+      .dot-a { animation: beat 2.6s ease-in-out 0s infinite; }
+      .dot-b { animation: beat 2.6s ease-in-out 0.65s infinite; }
+      .dot-c { animation: beat 2.6s ease-in-out 1.3s infinite; }
+      .dot-d { animation: beat 2.6s ease-in-out 1.95s infinite; }
+      @keyframes sweepX { 0% { transform: translateX(-180px); } 60%, 100% { transform: translateX(900px); } }
+      @keyframes beat { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect width="880" height="252" rx="8" fill="url(#abBg)" />
+  <rect x="0.75" y="0.75" width="878.5" height="250.5" rx="8" fill="none" stroke="#4A3223" stroke-width="1.35" />
+
+  <rect x="24" y="21" width="4.5" height="16" rx="1.5" fill="#C2613F" />
+  <text x="38" y="34" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#F3E9DC" font-weight="700">01 — ABOUT ME</text>
+  <text x="856" y="34" text-anchor="end" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="13.5" fill="#A48F7A">background &amp; focus</text>
+  <line x1="24" y1="52" x2="856" y2="52" stroke="#4A3223" stroke-width="1.15" />
+  <g clip-path="url(#abLineClip)">
+    <rect x="24" y="51" width="160" height="2" fill="url(#abSheen)" class="line-sweep" />
+  </g>
+
+  <text x="28" y="88" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="17" fill="#F3E9DC">Computer Science graduate in Cairo working across <tspan fill="#C2613F" font-weight="700">Data Science</tspan>, <tspan fill="#6B6F4E" font-weight="700">BI</tspan>, and <tspan fill="#F3E9DC" font-weight="700">Applied ML</tspan>.</text>
+
+  <text x="28" y="121" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="14" fill="#F3E9DC" fill-opacity="0.82">Most of my projects start with messy, uncooperative datasets — telecom logs, retail orders, credit histories,</text>
+  <text x="28" y="144" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="14" fill="#F3E9DC" fill-opacity="0.82">or raw NASA experiment files — and finish as calibrated models or dashboards built for real decisions.</text>
+
+  <rect x="24" y="176" width="199" height="52" rx="6" fill="#1E1510" stroke="#4A3223" stroke-width="1.1" />
+  <rect x="24" y="176" width="4" height="52" rx="2" fill="#C2613F" />
+  <circle cx="42" cy="194" r="2.6" fill="#C2613F" class="dot-a" />
+  <text x="53" y="198" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#C2613F" font-weight="700">FOCUS 01</text>
+  <text x="40" y="217" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14" fill="#F3E9DC">Churn &amp; Retention</text>
+
+  <rect x="235" y="176" width="199" height="52" rx="6" fill="#1E1510" stroke="#4A3223" stroke-width="1.1" />
+  <rect x="235" y="176" width="4" height="52" rx="2" fill="#6B6F4E" />
+  <circle cx="253" cy="194" r="2.6" fill="#6B6F4E" class="dot-b" />
+  <text x="264" y="198" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#6B6F4E" font-weight="700">FOCUS 02</text>
+  <text x="251" y="217" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14" fill="#F3E9DC">Customer Segments</text>
+
+  <rect x="446" y="176" width="199" height="52" rx="6" fill="#1E1510" stroke="#4A3223" stroke-width="1.1" />
+  <rect x="446" y="176" width="4" height="52" rx="2" fill="#C2613F" />
+  <circle cx="464" cy="194" r="2.6" fill="#C2613F" class="dot-c" />
+  <text x="475" y="198" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#C2613F" font-weight="700">FOCUS 03</text>
+  <text x="462" y="217" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14" fill="#F3E9DC">Explainable Risk AI</text>
+
+  <rect x="657" y="176" width="199" height="52" rx="6" fill="#1E1510" stroke="#4A3223" stroke-width="1.1" />
+  <rect x="657" y="176" width="4" height="52" rx="2" fill="#A48F7A" />
+  <circle cx="675" cy="194" r="2.6" fill="#A48F7A" class="dot-d" />
+  <text x="686" y="198" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#A48F7A" font-weight="700">FOCUS 04</text>
+  <text x="673" y="217" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="14" fill="#F3E9DC">BI &amp; Dashboards</text>
+</svg>

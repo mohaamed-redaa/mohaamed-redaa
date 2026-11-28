@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 58" width="880" height="58" role="img" aria-label="Selected Projects">
+  <defs>
+    <linearGradient id="hpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#150F0B" />
+      <stop offset="100%" stop-color="#211711" />
+    </linearGradient>
+    <linearGradient id="hpSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3E9DC" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C2613F" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#F3E9DC" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="hpLineClip">
+      <rect x="24" y="48" width="832" height="2" />
+    </clipPath>
+    <style>
+      .line-sweep { animation: sweepX 5.5s ease-in-out 1s infinite; }
+      @keyframes sweepX { 0% { transform: translateX(-180px); } 60%, 100% { transform: translateX(900px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect width="880" height="58" rx="8" fill="url(#hpBg)" />
+  <rect x="0.75" y="0.75" width="878.5" height="56.5" rx="8" fill="none" stroke="#4A3223" stroke-width="1.35" />
+
+  <rect x="24" y="17" width="4.5" height="16" rx="1.5" fill="#C2613F" />
+  <text x="38" y="30" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#F3E9DC" font-weight="700">03 — SELECTED PROJECTS</text>
+  <text x="856" y="30" text-anchor="end" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="13.5" fill="#A48F7A">click any card to open repository</text>
+  <line x1="24" y1="49" x2="856" y2="49" stroke="#4A3223" stroke-width="1.1" />
+  <g clip-path="url(#hpLineClip)">
+    <rect x="24" y="48" width="160" height="2" fill="url(#hpSheen)" class="line-sweep" />
+  </g>
+</svg>

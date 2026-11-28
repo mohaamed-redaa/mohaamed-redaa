@@ -5,48 +5,13 @@
 
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="Mohamed Reda — Data Science, Analytics &amp; BI" />
-  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg" width="212" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg" width="212" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg" width="280" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg" width="280" alt="Gmail" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <sub><a href="#about">About</a> &nbsp;·&nbsp; <a href="#stack">Stack</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#activity">Activity</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
-
-### About
-
-Computer Science graduate based in Cairo, working across **Data Science, Business Intelligence, and Applied ML**.
-
-Most of my projects start with messy, uncooperative datasets — telecom logs, retail orders, credit histories, or raw NASA experiment files — and end as a calibrated model or interactive dashboard someone can actually make a call from. Right now I spend most of my time on **churn & revenue retention**, **customer segmentation**, and **explainable risk modeling**.
-
-<br/>
-
-### Stack
-
-<div align="center">
-  <img src="./assets/toolkit.svg" width="100%" alt="Technical Stack" />
-</div>
-
-<br/>
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/F3E9DC" /><img src="https://cdn.simpleicons.org/python/4A3223" height="21" alt="Python" /></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/A48F7A" height="21" alt="Pandas" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/numpy/C2613F" height="21" alt="NumPy" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/scikitlearn/C2613F" height="21" alt="Scikit-learn" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/plotly/6B6F4E" height="21" alt="Plotly" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/streamlit/C2613F" height="21" alt="Streamlit" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jupyter/A48F7A" height="21" alt="Jupyter" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/6B6F4E" height="21" alt="SQL" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/C2613F" height="21" alt="Git" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F3E9DC" /><img src="https://cdn.simpleicons.org/github/4A3223" height="21" alt="GitHub" /></picture>
+  <a href="#about"><img src="./assets/nav-about.svg" width="198" alt="About" /></a>&nbsp;&nbsp;<a href="#stack"><img src="./assets/nav-stack.svg" width="198" alt="Stack" /></a>&nbsp;&nbsp;<a href="#projects"><img src="./assets/nav-projects.svg" width="198" alt="Projects" /></a>&nbsp;&nbsp;<a href="#contact"><img src="./assets/nav-contact.svg" width="198" alt="Contact" /></a>
 </div>
 
 <br/>
@@ -55,7 +20,52 @@ Most of my projects start with messy, uncooperative datasets — telecom logs, r
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-### Projects
+<a name="about"></a>
+
+<div align="center">
+  <img src="./assets/about.svg" width="100%" alt="01 — About Me" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<a name="stack"></a>
+
+<div align="center">
+  <img src="./assets/toolkit.svg" width="100%" alt="02 — Technical Stack" />
+</div>
+
+<br/>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/F3E9DC" /><img src="https://cdn.simpleicons.org/python/4A3223" height="24" alt="Python" /></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/A48F7A" height="24" alt="Pandas" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/C2613F" height="24" alt="NumPy" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scikitlearn/C2613F" height="24" alt="Scikit-learn" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/plotly/6B6F4E" height="24" alt="Plotly" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/C2613F" height="24" alt="Streamlit" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jupyter/A48F7A" height="24" alt="Jupyter" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/6B6F4E" height="24" alt="SQL" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/C2613F" height="24" alt="Git" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F3E9DC" /><img src="https://cdn.simpleicons.org/github/4A3223" height="24" alt="GitHub" /></picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<a name="projects"></a>
+
+<div align="center">
+  <img src="./assets/heading-projects.svg" width="100%" alt="03 — Selected Projects" />
+</div>
+
+<br/>
 
 <a href="https://github.com/mohaamed-redaa/Telecom-Value-at-Risk-Retention-Engine">
   <img src="./assets/project-01.svg" width="100%" alt="Telecom Value at Risk — Retention Engine" />
@@ -141,30 +151,11 @@ Most of my projects start with messy, uncooperative datasets — telecom logs, r
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-### Activity
+<a name="contact"></a>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=mohaamed-redaa&background=17100C&border=4A3223&stroke=4A3223&ring=C2613F&fire=C2613F&currStreakNum=F3E9DC&sideNums=F3E9DC&currStreakLabel=A48F7A&sideLabels=A48F7A&dates=6B6F4E&border_radius=6" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
-
-### Contact
-
-If you're working on an interesting data problem, hiring for analytics / BI / data science roles, or want to compare notes on a project, feel free to reach out.
-
-<br/>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg" width="196" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;
-  <a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg" width="196" alt="Gmail" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/mohaamed-redaa?tab=repositories"><img src="./assets/link-github.svg" width="196" alt="GitHub" /></a>
+  <img src="./assets/contact.svg" width="100%" alt="04 — Get in Touch" />
+  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg" width="280" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg" width="280" alt="Gmail" /></a>
 </div>
 
 <br/>
