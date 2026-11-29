@@ -4,38 +4,38 @@
 -->
 
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Mohamed Reda — Data Science, Analytics &amp; BI" />
-  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg" width="280" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg" width="280" alt="Gmail" /></a>
+  <img src="./assets/hero.svg?v=3" width="100%" alt="Mohamed Reda — Data Science, Analytics &amp; BI" />
+  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg?v=3" width="280" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg?v=3" width="280" alt="Gmail" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="#about"><img src="./assets/nav-about.svg" width="198" alt="About" /></a>&nbsp;&nbsp;<a href="#stack"><img src="./assets/nav-stack.svg" width="198" alt="Stack" /></a>&nbsp;&nbsp;<a href="#projects"><img src="./assets/nav-projects.svg" width="198" alt="Projects" /></a>&nbsp;&nbsp;<a href="#contact"><img src="./assets/nav-contact.svg" width="198" alt="Contact" /></a>
+  <a href="#about"><img src="./assets/nav-about.svg?v=3" width="198" alt="About" /></a>&nbsp;&nbsp;<a href="#stack"><img src="./assets/nav-stack.svg?v=3" width="198" alt="Stack" /></a>&nbsp;&nbsp;<a href="#projects"><img src="./assets/nav-projects.svg?v=3" width="198" alt="Projects" /></a>&nbsp;&nbsp;<a href="#contact"><img src="./assets/nav-contact.svg?v=3" width="198" alt="Contact" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a name="about"></a>
 
 <div align="center">
-  <img src="./assets/about.svg" width="100%" alt="01 — About Me" />
+  <img src="./assets/about.svg?v=3" width="100%" alt="01 — About Me" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a name="stack"></a>
 
 <div align="center">
-  <img src="./assets/toolkit.svg" width="100%" alt="02 — Technical Stack" />
+  <img src="./assets/toolkit.svg?v=3" width="100%" alt="02 — Technical Stack" />
 </div>
 
 <br/>
@@ -56,19 +56,19 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a name="projects"></a>
 
 <div align="center">
-  <img src="./assets/heading-projects.svg" width="100%" alt="03 — Selected Projects" />
+  <img src="./assets/heading-projects.svg?v=3" width="100%" alt="03 — Selected Projects" />
 </div>
 
 <br/>
 
 <a href="https://github.com/mohaamed-redaa/Telecom-Value-at-Risk-Retention-Engine">
-  <img src="./assets/project-01.svg" width="100%" alt="Telecom Value at Risk — Retention Engine" />
+  <img src="./assets/project-01.svg?v=3" width="100%" alt="Telecom Value at Risk — Retention Engine" />
 </a>
 
 <details>
@@ -84,7 +84,7 @@
 <br/>
 
 <a href="https://github.com/mohaamed-redaa/Retail-Intelligence-Dashboard">
-  <img src="./assets/project-02.svg" width="100%" alt="Retail Intelligence Dashboard" />
+  <img src="./assets/project-02.svg?v=3" width="100%" alt="Retail Intelligence Dashboard" />
 </a>
 
 <details>
@@ -100,7 +100,7 @@
 <br/>
 
 <a href="https://github.com/Ahmed-Abdelrazek2/Credit-risk-prediction">
-  <img src="./assets/project-03.svg" width="100%" alt="AI-Powered Credit Risk Scoring System" />
+  <img src="./assets/project-03.svg?v=3" width="100%" alt="AI-Powered Credit Risk Scoring System" />
 </a>
 
 <details>
@@ -116,7 +116,7 @@
 <br/>
 
 <a href="https://github.com/Modther15/OrbitFlame">
-  <img src="./assets/project-04.svg" width="100%" alt="OrbitFlame — NASA Space Apps Challenge" />
+  <img src="./assets/project-04.svg?v=3" width="100%" alt="OrbitFlame — NASA Space Apps Challenge" />
 </a>
 
 <details>
@@ -132,7 +132,7 @@
 <br/>
 
 <a href="https://github.com/reedaa22/real-estate-chatbot">
-  <img src="./assets/project-05.svg" width="100%" alt="Manzor — Real Estate AI Chatbot" />
+  <img src="./assets/project-05.svg?v=3" width="100%" alt="Manzor — Real Estate AI Chatbot" />
 </a>
 
 <details>
@@ -148,18 +148,18 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a name="contact"></a>
 
 <div align="center">
-  <img src="./assets/contact.svg" width="100%" alt="04 — Get in Touch" />
-  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg" width="280" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg" width="280" alt="Gmail" /></a>
+  <img src="./assets/contact.svg?v=3" width="100%" alt="04 — Get in Touch" />
+  <a href="https://www.linkedin.com/in/mohamedredaa111"><img src="./assets/link-linkedin.svg?v=3" width="280" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:mohamed.reda.17y@gmail.com?subject=Reaching%20out%20from%20GitHub"><img src="./assets/link-email.svg?v=3" width="280" alt="Gmail" /></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Mohamed Reda — Cairo, Egypt" />
+  <img src="./assets/footer.svg?v=3" width="100%" alt="Mohamed Reda — Cairo, Egypt" />
 </div>
