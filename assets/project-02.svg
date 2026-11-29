@@ -12,6 +12,51 @@
     <clipPath id="p2BtnClip">
       <rect x="608" y="154" width="248" height="36" rx="6" />
     </clipPath>
+    
+    <clipPath id="pgFireClip">
+      <rect x="0" y="0" width="880" height="214" rx="8" />
+    </clipPath>
+    <filter id="pgFireFilter" x="-10%" y="-25%" width="120%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024 0.068" numOctaves="2" seed="9" result="pgN">
+        <animate attributeName="baseFrequency" values="0.024 0.068; 0.034 0.096; 0.024 0.068" dur="1.2s" repeatCount="indefinite" />
+      </feTurbulence>
+      <feOffset in="pgN" dx="0" dy="0" result="pgM">
+        <animate attributeName="dy" values="0; -140" dur="0.85s" repeatCount="indefinite" />
+      </feOffset>
+      <feColorMatrix in="pgM" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 2.3 -0.6" result="pgS" />
+      <feDisplacementMap in="SourceGraphic" in2="pgS" scale="38" xChannelSelector="R" yChannelSelector="G" result="pgF" />
+      <feGaussianBlur in="pgF" stdDeviation="1.3" result="pgB" />
+      <feMerge>
+        <feMergeNode in="pgB" />
+        <feMergeNode in="pgF" />
+      </feMerge>
+    </filter>
+    <linearGradient id="pgFireDeep" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7A0000" />
+      <stop offset="38%" stop-color="#D81E00" />
+      <stop offset="70%" stop-color="#FF4D00" />
+      <stop offset="92%" stop-color="#FF8800" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FF2200" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pgFireMid" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FF3300" />
+      <stop offset="45%" stop-color="#FF7A00" />
+      <stop offset="78%" stop-color="#FFCC22" />
+      <stop offset="95%" stop-color="#FFEE66" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FFFFAA" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pgFireHot" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FF9900" />
+      <stop offset="45%" stop-color="#FFE044" />
+      <stop offset="80%" stop-color="#FFFCE0" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="pgFlashGrad" cx="50%" cy="55%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92" />
+      <stop offset="38%" stop-color="#FFCC33" stop-opacity="0.75" />
+      <stop offset="74%" stop-color="#FF4500" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#4E0000" stop-opacity="0" />
+    </radialGradient>
     <style>
       .cluster-ring { transform-origin: 836px 35px; animation: spinRing 12s linear infinite; }
       .dot-live { animation: beat 2.3s ease-in-out infinite; }
@@ -23,8 +68,46 @@
       @keyframes glide { 0% { transform: translateX(-90px); } 45%, 100% { transform: translateX(300px); } }
       @keyframes nudge { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -2px); } }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    
+      .pg-content { opacity: 0; animation: pgReveal 0.78s ease-out 7.12s forwards; }
+      .pg-fire-1 { transform: translateY(274px); opacity: 0; animation: pgFireAnim1 3.98s cubic-bezier(0.28, 0.06, 0.22, 1) 3.92s forwards; }
+      .pg-fire-2 { transform: translateY(289px); opacity: 0; animation: pgFireAnim2 3.88s cubic-bezier(0.28, 0.06, 0.22, 1) 4.0s forwards; }
+      .pg-fire-3 { transform: translateY(304px); opacity: 0; animation: pgFireAnim3 3.8s cubic-bezier(0.28, 0.06, 0.22, 1) 4.08s forwards; }
+      .pg-flash { opacity: 0; animation: pgFlashPeak 1.15s ease-in-out 6.82s forwards; }
+      @keyframes pgReveal { 0% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes pgFireAnim1 {
+        0%   { transform: translateY(274px); opacity: 0; }
+        16%  { transform: translateY(0px); opacity: 0.98; }
+        76%  { transform: translateY(-14px); opacity: 0.96; }
+        88%  { transform: translateY(-28px); opacity: 0.55; }
+        100% { transform: translateY(-48px); opacity: 0; }
+      }
+      @keyframes pgFireAnim2 {
+        0%   { transform: translateY(289px); opacity: 0; }
+        18%  { transform: translateY(-4px); opacity: 0.95; }
+        76%  { transform: translateY(-20px); opacity: 0.92; }
+        89%  { transform: translateY(-36px); opacity: 0.45; }
+        100% { transform: translateY(-56px); opacity: 0; }
+      }
+      @keyframes pgFireAnim3 {
+        0%   { transform: translateY(304px); opacity: 0; }
+        20%  { transform: translateY(0px); opacity: 0.92; }
+        75%  { transform: translateY(-16px); opacity: 0.85; }
+        88%  { transform: translateY(-32px); opacity: 0.35; }
+        100% { transform: translateY(-52px); opacity: 0; }
+      }
+      @keyframes pgFlashPeak {
+        0%   { opacity: 0; }
+        32%  { opacity: 0.9; }
+        100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pg-content { opacity: 1 !important; }
+        .pg-fire-wrap { display: none !important; }
+      }
     </style>
   </defs>
+  <g class="pg-content">
 
   <rect width="880" height="214" rx="8" fill="url(#p2Bg)" />
   <rect x="0.75" y="0.75" width="878.5" height="212.5" rx="8" fill="none" stroke="#4E0000" stroke-width="1.35" />
@@ -66,4 +149,17 @@
     <text x="843" y="177" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700" fill="#6B6F4E" class="arrow-nudge">↗</text>
   </g>
   <rect x="608" y="154" width="248" height="36" rx="6" fill="none" stroke="#6B6F4E" stroke-width="1.25" />
+  </g>
+  <g class="pg-fire-wrap" clip-path="url(#pgFireClip)">
+    <g class="pg-fire-1" filter="url(#pgFireFilter)">
+      <path d="M -40 634 L -40 81 Q 4 1 47 96 Q 91 -14 135 73 Q 178 -30 222 96 Q 265 1 309 73 Q 353 -14 396 96 Q 440 -30 484 73 Q 527 1 571 96 Q 615 -14 658 73 Q 702 -30 745 96 Q 789 1 833 73 Q 876 -14 920 96 L 920 634 Z" fill="url(#pgFireDeep)" />
+    </g>
+    <g class="pg-fire-2" filter="url(#pgFireFilter)">
+      <path d="M -40 634 L -40 115 Q 8 44 56 128 Q 104 30 152 108 Q 200 17 248 128 Q 296 44 344 108 Q 392 30 440 128 Q 488 17 536 108 Q 584 44 632 128 Q 680 30 728 108 Q 776 17 824 128 Q 872 44 920 108 L 920 634 Z" fill="url(#pgFireMid)" />
+    </g>
+    <g class="pg-fire-3" filter="url(#pgFireFilter)">
+      <path d="M -40 634 L -40 154 Q 13 92 67 165 Q 120 80 173 148 Q 227 69 280 165 Q 333 92 387 148 Q 440 80 493 165 Q 547 69 600 148 Q 653 92 707 165 Q 760 80 813 148 Q 867 69 920 165 L 920 634 Z" fill="url(#pgFireHot)" />
+    </g>
+    <rect x="0" y="0" width="880" height="214" fill="url(#pgFlashGrad)" class="pg-flash" />
+  </g>
 </svg>
