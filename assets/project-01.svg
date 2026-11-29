@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img" aria-label="Telecom Value at Risk — Retention Engine">
   <defs>
     <linearGradient id="p1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#150F0B" />
-      <stop offset="100%" stop-color="#221711" />
+      <stop offset="0%" stop-color="#180303" />
+      <stop offset="100%" stop-color="#2C0606" />
     </linearGradient>
     <linearGradient id="p1BtnSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F3E9DC" stop-opacity="0" />
@@ -26,7 +26,7 @@
   </defs>
 
   <rect width="880" height="214" rx="8" fill="url(#p1Bg)" />
-  <rect x="0.75" y="0.75" width="878.5" height="212.5" rx="8" fill="none" stroke="#4A3223" stroke-width="1.35" />
+  <rect x="0.75" y="0.75" width="878.5" height="212.5" rx="8" fill="none" stroke="#4E0000" stroke-width="1.35" />
   <rect x="0.75" y="0.75" width="7" height="212.5" rx="3" fill="#C2613F" />
 
   <circle cx="38" cy="36" r="3.2" fill="#C2613F" class="dot-live" />
@@ -38,9 +38,9 @@
 
   <text x="34" y="177" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11" fill="#A48F7A">Python  ·  XGBoost  ·  LightGBM  ·  106 Features</text>
 
-  <line x1="586" y1="24" x2="586" y2="190" stroke="#4A3223" stroke-width="1.25" />
+  <line x1="586" y1="24" x2="586" y2="190" stroke="#4E0000" stroke-width="1.25" />
 
-  <path d="M 782 50 C 798 48, 806 36, 822 34 C 834 33, 842 26, 854 22" fill="none" stroke="#4A3223" stroke-width="2.1" stroke-linecap="round" />
+  <path d="M 782 50 C 798 48, 806 36, 822 34 C 834 33, 842 26, 854 22" fill="none" stroke="#4E0000" stroke-width="2.1" stroke-linecap="round" />
   <path d="M 782 50 C 798 48, 806 36, 822 34 C 834 33, 842 26, 854 22" fill="none" stroke="#C2613F" stroke-width="2.3" stroke-linecap="round" class="curve-trace" />
   <circle cx="854" cy="22" r="3" fill="#F3E9DC" class="dot-live" />
 
@@ -49,7 +49,7 @@
   <text x="608" y="130" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="13.5" fill="#A48F7A">0.6976 ROC-AUC · +59.9% ROI</text>
 
   <g clip-path="url(#p1BtnClip)">
-    <rect x="608" y="154" width="248" height="36" rx="6" fill="#261913" />
+    <rect x="608" y="154" width="248" height="36" rx="6" fill="#320606" />
     <rect x="608" y="154" width="84" height="36" fill="url(#p1BtnSheen)" class="btn-sheen" />
     <rect x="608" y="154" width="5" height="36" fill="#C2613F" />
     <circle cx="624" cy="167" r="1.9" fill="none" stroke="#F3E9DC" stroke-width="1.3" />

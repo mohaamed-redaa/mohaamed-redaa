@@ -20,7 +20,7 @@
   </defs>
 
   <g clip-path="url(#liClip)">
-    <rect x="0.75" y="0.75" width="278.5" height="54.5" rx="6" fill="#18110D" />
+    <rect x="0.75" y="0.75" width="278.5" height="54.5" rx="6" fill="#1C0404" />
     <rect x="0" y="0" width="90" height="56" fill="url(#liSheen)" class="sheen" />
     <rect x="0.75" y="0.75" width="6.5" height="54.5" fill="#6B6F4E" />
 

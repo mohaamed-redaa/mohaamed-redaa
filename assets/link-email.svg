@@ -22,11 +22,11 @@
   </defs>
 
   <g clip-path="url(#emClip)">
-    <rect x="0.75" y="0.75" width="278.5" height="54.5" rx="6" fill="#18110D" />
+    <rect x="0.75" y="0.75" width="278.5" height="54.5" rx="6" fill="#1C0404" />
     <rect x="0" y="0" width="90" height="56" fill="url(#emSheen)" class="sheen" />
     <rect x="0.75" y="0.75" width="6.5" height="54.5" fill="#C2613F" />
 
-    <rect x="19" y="11" width="34" height="34" rx="5" fill="#2A1913" stroke="#C2613F" stroke-width="1.05" />
+    <rect x="19" y="11" width="34" height="34" rx="5" fill="#360606" stroke="#C2613F" stroke-width="1.05" />
     <rect x="26.5" y="21" width="19" height="14" rx="1.8" fill="none" stroke="#F3E9DC" stroke-width="1.45" />
     <path d="M 27.2 22.2 L 36 29 L 44.8 22.2" fill="none" stroke="#C2613F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="flap" />
 

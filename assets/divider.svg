@@ -29,8 +29,8 @@
   </defs>
 
   
-  <line x1="0" y1="15" x2="414" y2="15" stroke="#4A3223" stroke-width="1.15" />
-  <line x1="466" y1="15" x2="880" y2="15" stroke="#4A3223" stroke-width="1.15" />
+  <line x1="0" y1="15" x2="414" y2="15" stroke="#4E0000" stroke-width="1.15" />
+  <line x1="466" y1="15" x2="880" y2="15" stroke="#4E0000" stroke-width="1.15" />
 
   
   <line x1="414" y1="15" x2="0" y2="15" stroke="#C2613F" stroke-width="1.4" stroke-linecap="round" class="pulse-left" />

@@ -13,12 +13,12 @@
     </style>
   </defs>
   <g clip-path="url(#ncClip)">
-    <rect x="0.75" y="0.75" width="196.5" height="38.5" rx="5" fill="#18110D" />
+    <rect x="0.75" y="0.75" width="196.5" height="38.5" rx="5" fill="#1C0404" />
     <rect x="0" y="0" width="68" height="40" fill="url(#ncSheen)" class="sheen" />
     <rect x="0.75" y="0.75" width="4.5" height="38.5" fill="#A48F7A" />
     <text x="18" y="24" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10.5" font-weight="700" fill="#A48F7A">04</text>
     <text x="42" y="24" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, sans-serif" font-size="11.5" letter-spacing="2.2" font-weight="700" fill="#F3E9DC">CONTACT</text>
     <text x="180" y="24" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" fill="#A48F7A">↓</text>
   </g>
-  <rect x="0.75" y="0.75" width="196.5" height="38.5" rx="5" fill="none" stroke="#4A3223" stroke-width="1.2" />
+  <rect x="0.75" y="0.75" width="196.5" height="38.5" rx="5" fill="none" stroke="#4E0000" stroke-width="1.2" />
 </svg>

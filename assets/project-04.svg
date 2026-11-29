@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img" aria-label="OrbitFlame — NASA Space Apps Challenge">
   <defs>
     <linearGradient id="p4Bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#150F0B" />
-      <stop offset="100%" stop-color="#211813" />
+      <stop offset="0%" stop-color="#180303" />
+      <stop offset="100%" stop-color="#290707" />
     </linearGradient>
     <linearGradient id="p4BtnSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F3E9DC" stop-opacity="0" />
@@ -26,7 +26,7 @@
   </defs>
 
   <rect width="880" height="214" rx="8" fill="url(#p4Bg)" />
-  <rect x="0.75" y="0.75" width="878.5" height="212.5" rx="8" fill="none" stroke="#4A3223" stroke-width="1.35" />
+  <rect x="0.75" y="0.75" width="878.5" height="212.5" rx="8" fill="none" stroke="#4E0000" stroke-width="1.35" />
   <rect x="0.75" y="0.75" width="7" height="212.5" rx="3" fill="#A48F7A" />
 
   <circle cx="38" cy="36" r="3.2" fill="#A48F7A" class="core-glow" />
@@ -38,9 +38,9 @@
 
   <text x="34" y="177" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="11" fill="#A48F7A">Data Engineering  ·  68 Unit Rules  ·  18 JSON Datasets</text>
 
-  <line x1="586" y1="24" x2="586" y2="190" stroke="#4A3223" stroke-width="1.25" />
+  <line x1="586" y1="24" x2="586" y2="190" stroke="#4E0000" stroke-width="1.25" />
 
-  <circle cx="830" cy="38" r="17" fill="none" stroke="#4A3223" stroke-width="1.2" />
+  <circle cx="830" cy="38" r="17" fill="none" stroke="#4E0000" stroke-width="1.2" />
   <ellipse cx="830" cy="38" rx="23" ry="8.5" transform="rotate(-24 830 38)" fill="none" stroke="#A48F7A" stroke-width="1" stroke-opacity="0.65" />
   <circle cx="830" cy="38" r="4.5" fill="#C2613F" class="core-glow" />
   <g class="orbit-rot">
@@ -52,7 +52,7 @@
   <text x="608" y="130" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="13.5" fill="#C2613F">20 studies · 16 downstream models</text>
 
   <g clip-path="url(#p4BtnClip)">
-    <rect x="608" y="154" width="248" height="36" rx="6" fill="#241D17" />
+    <rect x="608" y="154" width="248" height="36" rx="6" fill="#2E0808" />
     <rect x="608" y="154" width="84" height="36" fill="url(#p4BtnSheen)" class="btn-sheen" />
     <rect x="608" y="154" width="5" height="36" fill="#A48F7A" />
     <circle cx="624" cy="167" r="1.9" fill="none" stroke="#F3E9DC" stroke-width="1.3" />

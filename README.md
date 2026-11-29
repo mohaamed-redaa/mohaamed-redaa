@@ -1,6 +1,6 @@
 <!--
   MOHAMED REDA — GitHub Profile
-  Palette: #140E0A · #4A3223 · #6B6F4E · #C2613F · #A48F7A · #F3E9DC
+  Palette: #160202 · #4E0000 · #6B6F4E · #C2613F · #A48F7A · #F3E9DC
 -->
 
 <div align="center">
@@ -41,7 +41,7 @@
 <br/>
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/F3E9DC" /><img src="https://cdn.simpleicons.org/python/4A3223" height="24" alt="Python" /></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/F3E9DC" /><img src="https://cdn.simpleicons.org/python/4E0000" height="24" alt="Python" /></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/pandas/A48F7A" height="24" alt="Pandas" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/numpy/C2613F" height="24" alt="NumPy" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/scikitlearn/C2613F" height="24" alt="Scikit-learn" />&nbsp;&nbsp;&nbsp;&nbsp;
@@ -50,7 +50,7 @@
   <img src="https://cdn.simpleicons.org/jupyter/A48F7A" height="24" alt="Jupyter" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/mysql/6B6F4E" height="24" alt="SQL" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/git/C2613F" height="24" alt="Git" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F3E9DC" /><img src="https://cdn.simpleicons.org/github/4A3223" height="24" alt="GitHub" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F3E9DC" /><img src="https://cdn.simpleicons.org/github/4E0000" height="24" alt="GitHub" /></picture>
 </div>
 
 <br/>
